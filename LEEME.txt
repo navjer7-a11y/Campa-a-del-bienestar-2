@@ -1,0 +1,28 @@
+CRECER CON INFORMACIÓN — VERSIÓN MULTIPÁGINA
+
+La página de inicio es index.html. Cada tema abre un archivo HTML independiente.
+
+ORDEN DE LOS TEMAS
+01 Las adicciones — adicciones.html
+02 Violencia física — violencia-fisica.html
+03 Violencia psicológica — violencia-psicologica.html
+04 Violencia social — violencia-social.html
+05 Embarazo adolescente — embarazo-adolescente.html
+06 Pobreza y falta de oportunidades — pobreza-oportunidades.html
+07 Riesgos del uso de internet — riesgos-internet.html
+08 Hipersexualización y violencia sexual — hipersexualizacion-violencia-sexual.html
+
+DISEÑO
+- Inicio: negro con rojo neón.
+- Cada página de tema tiene su propio color.
+- Cada tema tiene introducción y apartados informativos.
+- Todas las páginas tienen enlace para volver al inicio.
+
+CÓMO PUBLICAR
+1. Descomprime este ZIP.
+2. Sube TODOS los archivos HTML, styles.css y la carpeta img completa a GitHub Pages o Netlify.
+3. Deja todos los archivos juntos en la misma carpeta.
+4. Abre index.html como página principal.
+
+ACTUALIZACIÓN DE CONTENIDO
+Se amplió la información de los ocho temas con apartados adicionales, ejemplos generales, señales de alerta, prevención, derechos, apoyo y recomendaciones de seguridad. El contenido está redactado con enfoque educativo y respetuoso.
